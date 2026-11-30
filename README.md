@@ -1,6 +1,6 @@
 # notify-service
 
-Tiny internal microservice that relays application events to a Slack channel.
+Tiny internal microservice that relays application events (errors, deploys, jobs) to a Slack channel.
 
 ## Setup
 
