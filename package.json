@@ -4,6 +4,6 @@
   "description": "Small internal service that relays notifications to Slack.",
   "main": "src/index.js",
   "scripts": { "start": "node src/index.js", "test": "node --test" },
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=20" },
   "dependencies": {}
 }
